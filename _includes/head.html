@@ -16,6 +16,7 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% endif %}
 
+  <script src="{{ '/public/js/script.js' | relative_url }}"></script>
   <link rel="stylesheet" href="{{ '/public/css/poole.css' | absolute_url }}">
   <link rel="stylesheet" href="{{ '/public/css/syntax.css' | absolute_url }}">
   <link rel="stylesheet" href="{{ '/public/css/lanyon.css' | absolute_url }}">
@@ -44,21 +45,4 @@
     ga('send', 'pageview');
   </script>
   {% endif %}
-
-
-
-  <!-- <script>
-    function toggleDarkMode() {
-      document.body.classList.toggle('dark-mode');
-      // 저장: 다음 방문 시 유지되게
-      if (document.body.classList.contains('dark-mode')) {
-        localStorage.setItem('theme', 'dark');
-      } else {
-        localStorage.setItem('theme', 'light');
-      }
-    }
-  </script> -->
-
-
-  
 </head>

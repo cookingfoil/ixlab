@@ -12,7 +12,7 @@
     <div class="wrap">
       <div class="masthead">
         <div class="container" >
-          <h3 class="masthead-title" style="padding-left: 4rem;">
+          <h3 class="masthead-title">
 
             <a href="{{ site.baseurl }}/" title="Home">
               <!-- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -->
@@ -21,7 +21,10 @@
 
           </h3>
 
-          <!-- <button id="darkModeToggle" class="dark-mode-toggle" title="Toggle Dark Mode">🌙</button> -->
+          <button type="button" id="darkModeToggle" class="dark-mode-toggle"
+                  aria-label="Dark mode" aria-pressed="false" hidden>
+            <span aria-hidden="true">🌙</span>
+          </button>
 
         </div>
       </div>
@@ -32,29 +35,5 @@
     </div>
 
     <label for="sidebar-checkbox" class="sidebar-toggle"></label>
-
-    <script src='{{ site.baseurl }}/public/js/script.js'></script>
   </body>
-
-
-  <!-- <script>
-    const darkModeToggle = document.getElementById('darkModeToggle');
-  
-    darkModeToggle.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    });
-  
-    window.addEventListener('DOMContentLoaded', () => {
-      const saved = localStorage.getItem('theme');
-      if (saved) {
-        document.documentElement.setAttribute('data-theme', saved);
-      }
-    });
-  </script> -->
-  
-
-  
 </html>

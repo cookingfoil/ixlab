@@ -560,82 +560,134 @@ a.pagination-item:hover {
   box-shadow: -.25rem 0 .5rem rgba(0,0,0,.1);
 }
 
+/* Color theme */
 
-
-/* Darkmode */
-
-/* html, html[data-theme="light"] { 
-	--light-text-color: rgb(72, 72, 74);
-  	--link-color: rgb(0, 112, 201);
-  	--main-background-color: rgb(255, 255, 255);
-  	--main-text-color: rgb(51, 51, 51);
+.masthead {
+  position: relative;
 }
 
-html[data-theme="dark"] {
-		--light-text-color: rgb(3, 3, 83);
-  		--link-color: rgb( 100, 210, 255);
-  		--main-background-color: rgb(28, 28, 30);
-  		--main-text-color: rgb(229, 229, 234);
-	}
-
-@media (prefers-color-scheme: dark) {
-	html, html[data-theme="dark"] {
-		--light-text-color: rgb(199, 199, 204);
-  		--link-color: rgb( 100, 210, 255);
-  		--main-background-color: rgb(28, 28, 30);
-  		--main-text-color: rgb(229, 229, 234);
-	}
-	
-	html[data-theme="light"] { 
-	--light-text-color: rgb(72, 72, 74);
-  	--link-color: rgb(0, 112, 201);
-  	--main-background-color: rgb(255, 255, 255);
-  	--main-text-color: rgb(51, 51, 51);
-	}
-} */
-
-/* Light Mode */
-html, html[data-theme="light"] {
-  --main-background-color: #fff;
-  --main-text-color: #000000;
-  --link-color: #0070c9;
+.masthead-title {
+  padding-inline: 4rem;
 }
 
-/* Dark Mode */
-html[data-theme="dark"] {
-  --main-background-color: #1c1c1e;
-  --main-text-color: #e5e5ea;
-  --link-color: #fffc64;
+.dark-mode-toggle {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #ddd;
+  border-radius: .25rem;
+  background-color: #fff;
+  color: #505050;
+  font: 1.2rem/1 "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  cursor: pointer;
 }
 
-/* 시스템 다크모드 대응 (선택) */
-@media (prefers-color-scheme: dark) {
-  html:not([data-theme="light"]) {
-    --main-background-color: #1c1c1e;
-    --main-text-color: #e5e5ea;
-    --link-color: #f2ff64;
+.dark-mode-toggle:hover {
+  background-color: #f5f5f5;
+}
+
+.dark-mode-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media print {
+  .dark-mode-toggle {
+    display: none;
   }
 }
 
-/* 실제 적용 */
-/* body {
-  background-color: var(--main-background-color);
-  color: var(--main-text-color);
+.publication-metric {
+  color: forestgreen;
+  opacity: .6;
 }
 
-a {
-  color: var(--link-color);
-} */
+.publication-award {
+  color: red;
+}
 
-.dark-mode-toggle {
-  position: fixed;
-  top: 20px;
-  right: 20px;
-  z-index: 1000;
-  background: #333;
-  color: white;
-  padding: 8px 12px;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --dark-background: #1c1c1e;
+  --dark-text: #e5e5ea;
+  --dark-muted: #b6b6c0;
+  --dark-link: #4da3ff;
+  --dark-surface: #29292e;
+  --dark-border: #474750;
+  background-color: var(--dark-background);
+  color: var(--dark-text);
+}
+
+[data-theme="dark"] body {
+  background-color: var(--dark-background);
+  color: var(--dark-text);
+}
+
+[data-theme="dark"] :is(h1, h2, h3, h4, h5, h6, strong, .page-title,
+                      .post-title, .post-title a, .masthead-title a, .related-posts li a) {
+  color: var(--dark-text);
+}
+
+[data-theme="dark"] :is(blockquote, .message, .post-date, .masthead-title small,
+                      .related-posts li small, .pagination) {
+  color: var(--dark-muted);
+}
+
+[data-theme="dark"] :is(a, .related-posts li a:hover) {
+  color: var(--dark-link);
+}
+
+[data-theme="dark"] .sidebar a {
+  color: #fff;
+}
+
+[data-theme="dark"] :is(code, pre, .message, tbody tr:nth-child(odd) td,
+                      tbody tr:nth-child(odd) th, a.pagination-item:hover,
+                      .dark-mode-toggle) {
+  background-color: var(--dark-surface);
+}
+
+[data-theme="dark"] code {
+  color: #ffabb7;
+}
+
+[data-theme="dark"] :is(.masthead, .related, .pagination-item, abbr[title],
+                      table, td, th, blockquote, .dark-mode-toggle) {
+  border-color: var(--dark-border);
+}
+
+[data-theme="dark"] hr {
+  border-top-color: var(--dark-border);
+  border-bottom: 0;
+}
+
+[data-theme="dark"] .sidebar-toggle {
+  background-color: var(--dark-surface);
+}
+
+[data-theme="dark"] .sidebar-toggle::before {
+  filter: brightness(0) invert(1);
+}
+
+[data-theme="dark"] .dark-mode-toggle {
+  color: var(--dark-text);
+}
+
+[data-theme="dark"] .dark-mode-toggle:hover,
+[data-theme="dark"] #sidebar-checkbox:focus ~ .sidebar-toggle,
+[data-theme="dark"] #sidebar-checkbox:checked ~ .sidebar-toggle {
+  background-color: var(--dark-border);
+}
+
+[data-theme="dark"] .publication-metric {
+  color: #9dd9a2;
+  opacity: 1;
+}
+
+[data-theme="dark"] .publication-award {
+  color: #ffabb7;
 }

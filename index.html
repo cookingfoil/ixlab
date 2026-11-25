@@ -35,7 +35,7 @@ title: Home
       display: inline-block;      /* 배경이 글자만큼만 나오도록 */
     }
     
-    body.dark-mode .section-title {
+    html[data-theme="dark"] .section-title {
       color: #ffffff;
       background-color: rgba(255, 255, 255, 0.1);
     }
@@ -129,11 +129,9 @@ title: Home
       background-color: #fff;  /* 배경색 흰색 (선명하게) */
     }
 
-    body.dark-mode .column-third {
-      color: #ffffff;
-      background-color: rgba(255, 255, 255, 0.138);
-      border: transparent;
-
+    html[data-theme="dark"] .column-third {
+      background-color: var(--dark-surface);
+      border-color: var(--dark-border);
     }
 
     .roboto-mono {
@@ -153,6 +151,22 @@ title: Home
       font-weight: 600;
       font-size: 16px;
       margin-right: 10px;
+    }
+
+    html[data-theme="dark"] .date-box {
+      background-color: var(--dark-surface);
+    }
+
+    .lab-mark-muted {
+      color: rgb(165, 164, 164);
+    }
+
+    .lab-mark-accent {
+      color: rgb(34, 0, 255);
+    }
+
+    html[data-theme="dark"] .lab-mark-accent {
+      color: var(--dark-link);
     }
 
     .news{
@@ -215,7 +229,7 @@ title: Home
           <br><br><br><br>
 
           <div style="font-family: sans-serif; font-size: 30px;">
-            <b>IXLAB</b> <span style="color: rgb(165, 164, 164);"> <span class="mobile-br"><br></span>Interaction + </span><span style="color: rgb(34, 0, 255);">X</span> <span style="color: rgba(165, 164, 164);">Lab</span>
+            <b>IXLAB</b> <span class="lab-mark-muted"> <span class="mobile-br"><br></span>Interaction + </span><span class="lab-mark-accent">X</span> <span class="lab-mark-muted">Lab</span>
           </div>
           
           <div style="font-family: sans-serif; font-size: 25px;">

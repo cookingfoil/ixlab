@@ -9,7 +9,7 @@ title: Publications
 **An Eye-Tracking Dataset for Viewing Distance Categories in Real-World Scenarios**<br>
 *Dohwa Kim\**, *Yejin Choi\**, *Seungbok Lee*, Chi Yoon Jung, and *Eunji Park*<br>
 *Scientific Data (2026)*
-*<span style="color: forestgreen; opacity: 0.6">IF=7.2 (Q1)</span>*
+*<span class="publication-metric">IF=7.2 (Q1)</span>*
 
 **Sticki: Personalized Content Moderation Using Image Overlays for Recontextualizing Aversive Videos**<br>
 *Yejin Choi\**, *Dohwa Kim\**, Youngeun Jun, Hyosu Kim, and *Eunji Park*<br>
@@ -19,13 +19,13 @@ title: Publications
 **Video-Centered Multimodal Learning for Non-Invasive Detection of Emotional Workload in Emotional Labor Settings**<br>
 *Yejin Choi*, *Yejin Jang*, and *Eunji Park*<br>
 *IEEE Access (2026)* 
-*<span style="color: forestgreen; opacity: 0.6">IF=4.2 (Q2)</span>*
+*<span class="publication-metric">IF=4.2 (Q2)</span>*
 [Download paper](https://cookingfoil.github.io/ixlab/papers/video-workload.pdf)
 
 **A Multimodal Dataset for Assessing Emotion, Stress, and Emotional Workload in Interpersonal Work Scenario**<br>
 Duri Lee, *Eunji Park*, Gyuna Kim, Yunjo Han, and Uichin Lee <br>
 *Scientific Data (2026)*
-*<span style="color: forestgreen; opacity: 0.6">IF=7.2 (Q1)</span>*
+*<span class="publication-metric">IF=7.2 (Q1)</span>*
 [Download paper](https://cookingfoil.github.io/ixlab/papers/scientificdata-2026-1.pdf)
 
 ---
@@ -41,7 +41,7 @@ Kyoungwon Cha\*, Dongjin Park\*, *Yejin Choi*, *Eunji Park*+, and Joon-Woo Lee+<
 **Human Digital Twins for Pervasive Healthcare: A Scoping Review** <br>
 Joonyoung Park\*, *Eunji Park*\*, Duri Lee, Soowon Kang, Takyeon Lee, Hwajung Hong, Sung-Ju Lee, Heepyung Kim, Yu Rang Park, and Uichin Lee <br>
 *Health Informatics Journal (2025)*
-*<span style="color: forestgreen; opacity: 0.6">IF=2.2 (Q3)</span>*
+*<span class="publication-metric">IF=2.2 (Q3)</span>*
 [Download paper](https://journals.sagepub.com/doi/10.1177/14604582251392455)
 
 **LibPad: Analyzing the Impact of OS-Specific Transfer Functions on Touchpad Pointing Performance**<br>
@@ -49,7 +49,7 @@ Joonyoung Park\*, *Eunji Park*\*, Duri Lee, Soowon Kang, Takyeon Lee, Hwajung Ho
 *ACM UIST 2025 Poster* [Download paper](https://cookingfoil.github.io/ixlab/papers/libpad-uist25poster.pdf)
 
 **"Gross!": Personalized Video Content Moderation Using Generative Image Overlays for Aversive Videos**<br>
-🏆 <span style="color: red">People's Choice Honorable Mention Award</span> <br>
+🏆 <span class="publication-award">People's Choice Honorable Mention Award</span> <br>
 *Yejin Choi*, *Dohwa Kim*, Youngeun Jun, Hyosu Kim, and *Eunji Park* <br>
 *ACM UIST 2025 Poster* [Download paper](https://cookingfoil.github.io/ixlab/papers/gross-uist25poster.pdf) <br>
 
@@ -67,7 +67,7 @@ Insu Kim, Suhyeon Shin, Junseob Kim, Jaemin Choi, Junhyub Lee, Sangeun Oh, *Eunj
 
 **Minwon 99: Malicious Civil Complaint Filtering System Using LLM-Based Text Emotion Moderation** 
 <br>
-🏆 <span style="color: red">Best Paper Award</span> (11/159, top 6.9%) <br>
+🏆 <span class="publication-award">Best Paper Award</span> (11/159, top 6.9%) <br>
 Seongmin Choi, Hohyun Song, Yeonghwan Shin, Kyusung Lee, and *Eunji Park* <br>
 *HCI KOREA 2025* [Download paper](https://cookingfoil.github.io/ixlab/papers/minwon99.pdf)
 
@@ -86,12 +86,12 @@ Sangjun Park, *Eunji Park*, Paul H Lee, and Uichin Lee <br>
 *ACM CHI 2023 Paper* [Download paper](https://cookingfoil.github.io/paper/paper_charlie.pdf)
 
 **Secrets of Gosu: Understanding Physical Combat Skills of Professional Players in First-Person Shooters** <br>
-🏆 <span style="color: red">Honorable Mention Award (top 5%)</span> <br>
+🏆 <span class="publication-award">Honorable Mention Award (top 5%)</span> <br>
 *Eunji Park*, Sangyoon Lee, Auejin Ham, Minyeop Choi, Sunjun Kim, and Byungjoo Lee    
 *ACM CHI 2021 Paper* [Download paper](https://cookingfoil.github.io/paper/park2021secrets.pdf) 
 
 **An Intermittent Click Planning Model** <br>
-🏆 <span style="color: red">Honorable Mention Award (top 5%)</span><br> 
+🏆 <span class="publication-award">Honorable Mention Award (top 5%)</span><br>
 *Eunji Park* and Byungjoo Lee  
 *ACM CHI 2020 Paper* [Download paper](https://cookingfoil.github.io/paper/paper_ICP.pdf)
 
