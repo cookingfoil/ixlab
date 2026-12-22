@@ -6,6 +6,11 @@ title: Publications
 
 <!-- ## **Conference Papers** -->
 --- 
+**TBA**<br>
+<!-- Seungwon Do, Jeongin Park, *Eunji Park*, Junseong Lee, and Jinwook Seo<br> -->
+*ACM CHI 2027*
+<!-- [Download paper](https://cookingfoil.github.io/ixlab/papers/sticki.pdf) -->
+
 **An Eye-Tracking Dataset for Viewing Distance Categories in Real-World Scenarios**<br>
 *Dohwa Kim\**, *Yejin Choi\**, *Seungbok Lee*, Chi Yoon Jung, and *Eunji Park*<br>
 *Scientific Data (2026)*
